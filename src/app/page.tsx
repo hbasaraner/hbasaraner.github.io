@@ -8,6 +8,10 @@ import { useState, useEffect } from "react";
 const MOBILE = 768;
 const TABLET = 1024;
 
+/**
+ * Landing page: animated chequered grid background sized to the viewport,
+ * with the intro and social links on top.
+ */
 export default function Home() {
   const [gridConfig, setGridConfig] = useState({
     cols: 20,

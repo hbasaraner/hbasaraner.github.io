@@ -3,6 +3,10 @@
 import { useState, useEffect } from "react";
 import { Moon, Sun } from "lucide-react";
 
+/**
+ * Light/dark theme switch. Starts from the saved preference (or the system
+ * setting) and persists the user's choice in localStorage.
+ */
 export default function ThemeToggle() {
   const [isDark, setIsDark] = useState(false);
 

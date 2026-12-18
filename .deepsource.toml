@@ -15,3 +15,5 @@ enabled = true
   environment = ["nodejs", "browser"]
   dialect = "typescript"
   module_system = "es-modules"
+  # Inline callbacks (event handlers, effects) are not counted for doc coverage.
+  skip_doc_coverage = ["arrow-function-expression", "function-expression"]
