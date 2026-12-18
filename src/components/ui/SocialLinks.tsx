@@ -3,6 +3,9 @@
 import { motion } from "framer-motion";
 import { FiGithub, FiLinkedin, FiMail, FiEdit3 } from "react-icons/fi";
 
+const BLOG_URL =
+  process.env.NEXT_PUBLIC_BLOG_URL || "https://blog.basaraner.dev";
+
 interface SocialLinkProps {
   readonly href: string;
   readonly icon: React.ComponentType<{ className?: string }>;
@@ -89,7 +92,7 @@ export function SocialLinks() {
         label="Email"
       />
       <SocialLink
-        href="https://blog.basaraner.dev"
+        href={BLOG_URL}
         icon={FiEdit3}
         label="Blog"
         isBlog={true}
