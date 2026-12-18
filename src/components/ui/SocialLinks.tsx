@@ -3,6 +3,9 @@
 import { motion } from "framer-motion";
 import { FiGithub, FiLinkedin, FiMail, FiEdit3 } from "react-icons/fi";
 
+const BLOG_URL =
+  process.env.NEXT_PUBLIC_BLOG_URL || "https://blog.basaraner.dev";
+
 interface SocialLinkProps {
   readonly href: string;
   readonly icon: React.ComponentType<{ className?: string }>;
@@ -10,6 +13,9 @@ interface SocialLinkProps {
   readonly isBlog?: boolean;
 }
 
+/**
+ * Animated icon link. Blog links fade the page out before navigating.
+ */
 function SocialLink({
   href,
   icon: Icon,
@@ -59,12 +65,15 @@ function SocialLink({
       aria-label={label}
     >
       <Icon
-        className={`w-5 h-5 transition-colors duration-200 text-foreground/60 hover:text-foreground`}
+        className="w-5 h-5 transition-colors duration-200 text-foreground/60 hover:text-foreground"
       />
     </motion.a>
   );
 }
 
+/**
+ * Row of social/profile links (GitHub, LinkedIn, email, blog).
+ */
 export function SocialLinks() {
   return (
     <motion.div
@@ -89,10 +98,10 @@ export function SocialLinks() {
         label="Email"
       />
       <SocialLink
-        href="https://blog.basaraner.dev"
+        href={BLOG_URL}
         icon={FiEdit3}
         label="Blog"
-        isBlog={true}
+        isBlog
       />
     </motion.div>
   );

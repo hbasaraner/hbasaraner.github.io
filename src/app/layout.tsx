@@ -66,6 +66,9 @@ export const viewport = {
   initialScale: 1,
 };
 
+/**
+ * Root layout: wraps every page in the <html>/<body> shell with global fonts and styles.
+ */
 export default function RootLayout({
   children,
 }: Readonly<{
