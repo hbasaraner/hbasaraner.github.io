@@ -1,0 +1,27 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0k4gbmzqf5r9n.js"
+3:I[36216,["$2"],"default"]
+4:I[5910,["$2"],"default"]
+8:I[82976,["$2"],"ClientPageRoot"]
+9:"/_next/static/chunks/2_nr9ezpzfj5x.js"
+a:I[52683,["$2","$9"],"default"]
+d:I[71,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[71,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[71,["$2"],"$13"]
+15:I[20694,["$2"],"IconMark"]
+:HL["/_next/static/chunks/28wh8_g7j028p.css","style"]
+6:X
+7:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L8",null,{"Component":"$a","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@b","$@c"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/2_nr9ezpzfj5x.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$6"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/28wh8_g7j028p.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0k4gbmzqf5r9n.js","async":true}]],["$","html",null,{"lang":"en","className":"IiFSJa_variable","suppressHydrationWarning":true,"children":["$","body",null,{"className":"font-mono antialiased","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hayrettin Başaraner - Frontend Developer"}],["$","meta","1",{"name":"description","content":"Passionate frontend developer crafting pixel-perfect, performant web experiences with React, TypeScript & Next.js. Transforming ideas into intuitive digital interfaces that users love."}],["$","meta","2",{"name":"author","content":"Hayrettin Başaraner"}],["$","meta","3",{"name":"keywords","content":"frontend developer,react developer,typescript expert,next.js specialist,tailwind css,web development,UI/UX design,javascript,responsive design,modern web technologies,performance optimization,user experience,clean code,portfolio,hayrettin başaraner"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","meta","5",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","6",{"name":"category","content":"technology"}],["$","meta","7",{"property":"og:title","content":"Hayrettin Başaraner - Frontend Developer"}],["$","meta","8",{"property":"og:description","content":"Transforming ideas into beautiful, performant web experiences. Specializing in React, TypeScript, and cutting-edge frontend technologies."}],["$","meta","9",{"property":"og:url","content":"https://hbasaraner.github.io/"}],["$","meta","10",{"property":"og:site_name","content":"Hayrettin Başaraner"}],["$","meta","11",{"property":"og:locale","content":"en_US"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:creator","content":"@hbasaraner"}],["$","meta","15",{"name":"twitter:title","content":"Hayrettin Başaraner - Frontend Developer"}],["$","meta","16",{"name":"twitter:description","content":"Crafting exceptional web experiences with React, TypeScript & Next.js. Building the future of the web, one component at a time."}],["$","link","17",{"rel":"icon","href":"/favicon.ico?favicon.2pko1122ohb_o.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L15","18",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$6"}},"u":"$@17","b":"ELA8A-EdiqbWHY2JgTOQz"}
+b:{}
+c:"$7:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+f:null
+6:300
+17:true
+6:C
+5:"$undefined"
+16:"$undefined"
+10:"$undefined"
